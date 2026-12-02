@@ -507,7 +507,7 @@ onBeforeUnmount(() => {
       ><span>No account. No uploads. No vendor firmware bundled.</span
       ><span
         ><a href="LICENSE" target="_blank" rel="noopener">GPLv2 license</a> ·
-        <a href="https://github.com/aleph-void/Korg-SQ-64-Emulator" target="_blank" rel="noopener noreferrer"
+        <a href="https://github.com/aleph-void/AV-Emu-Korg-SQ-64" target="_blank" rel="noopener noreferrer"
           >Emulator source</a
         >
         ·

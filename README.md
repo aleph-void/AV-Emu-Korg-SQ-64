@@ -8,7 +8,7 @@ This is an **experimental board model**, not a hardware certification. The ARM C
 
 ## Project repositories
 
-- [Korg-SQ-64-Emulator](https://github.com/aleph-void/Korg-SQ-64-Emulator) — this repository: the browser/native emulator, updater and backup/restore tools.
+- [AV-Emu-Korg-SQ-64](https://github.com/aleph-void/AV-Emu-Korg-SQ-64) — this repository: the browser/native emulator, updater and backup/restore tools.
 - [Korg-SQ-64-Custom-Firmware-Spec](https://github.com/aleph-void/Korg-SQ-64-Custom-Firmware-Spec) — the conformance specification that **Validate Image** runs against.
 - [Korg-SQ-64-Custom-Firmware-Repo](https://github.com/aleph-void/Korg-SQ-64-Custom-Firmware-Repo) — the community firmware registry whose validated images the browser emulator can load.
 

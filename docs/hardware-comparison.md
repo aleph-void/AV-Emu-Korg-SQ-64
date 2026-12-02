@@ -8,7 +8,7 @@ The maintainer has run firmware on their own SQ-64 and compared it with the emul
 
 ## Community report
 
-A community user developed a modification of stock 2.03 (per-pattern Bank Select + Program Change on tracks A–C) almost entirely in the browser emulator, then flashed it to their own device. The report is in [aleph-void/Korg-SQ-64-Emulator#1](https://github.com/aleph-void/Korg-SQ-64-Emulator/issues/1). The lists below are that user's observations on their device.
+A community user developed a modification of stock 2.03 (per-pattern Bank Select + Program Change on tracks A–C) almost entirely in the browser emulator, then flashed it to their own device. The report is in [aleph-void/AV-Emu-Korg-SQ-64#1](https://github.com/aleph-void/AV-Emu-Korg-SQ-64/issues/1). The lists below are that user's observations on their device.
 
 ## Behavior that matched the emulator
 
